@@ -1,0 +1,77 @@
+{
+  "purpose": "选择性公开、防止侵权并记录开发时间；不开源",
+  "generatedAt": "2026-11-27T20:19:33.731866+08:00",
+  "publicTag": "v2026-11-27-2019",
+  "originalProject": {
+    "commit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
+    "tag": "v2026-11-27-1908",
+    "archiveSha256": "153ece096f83dcb6d5df312cfc4292484f4df71358e536c53656f4a5c523e498"
+  },
+  "sourceExcerpts": [
+    {
+      "publicPath": "code/frontend/category.vue",
+      "originalRelativePath": "manli-app-forest-green/pages/category/category.vue",
+      "originalCommit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
+      "sha256": "7c5fc653c42c997a822e6ec81aaf56df89b3dbae6ac86348e9f88860d25650f5"
+    },
+    {
+      "publicPath": "code/admin/dashboard.vue",
+      "originalRelativePath": "满利到家后端管理系统/pages/business/dashboard.vue",
+      "originalCommit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
+      "sha256": "856764168f09ee5eb4fed54dac16da98d7904db4ea7351ea0beb3b6fb0678d9b"
+    },
+    {
+      "publicPath": "code/cloud/category.js",
+      "originalRelativePath": "满利到家后端管理系统/uniCloud-alipay/cloudfunctions/manli-admin-co/category.js",
+      "originalCommit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
+      "sha256": "a5dd8acf72cdf38891693334652666d4fd28b21ddbf5ef0c4657ba3760c83e99"
+    }
+  ],
+  "publicFiles": [
+    {
+      "path": ".gitignore",
+      "bytes": 108,
+      "sha256": "2e0791022435624a0662079bf7744b117f138747c37ea4bb8ba5fef585b77c9a"
+    },
+    {
+      "path": "code/admin/dashboard.vue",
+      "bytes": 9298,
+      "sha256": "856764168f09ee5eb4fed54dac16da98d7904db4ea7351ea0beb3b6fb0678d9b"
+    },
+    {
+      "path": "code/cloud/category.js",
+      "bytes": 2921,
+      "sha256": "a5dd8acf72cdf38891693334652666d4fd28b21ddbf5ef0c4657ba3760c83e99"
+    },
+    {
+      "path": "code/frontend/category.vue",
+      "bytes": 7491,
+      "sha256": "7c5fc653c42c997a822e6ec81aaf56df89b3dbae6ac86348e9f88860d25650f5"
+    },
+    {
+      "path": "images/admin-dashboard.png",
+      "bytes": 101958,
+      "sha256": "073c132c58e243165172c915430eb9643cd5f4cec2d39d8570f5d18c3b48f8cf"
+    },
+    {
+      "path": "images/frontend-category.png",
+      "bytes": 149615,
+      "sha256": "b0897ae0bb706e0c3b610b6c512511f3ee2df1559f65783c1f7ee1cbd78d31d1"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1385,
+      "sha256": "196bc642e575f325e84e983c748f9284612c66309976372a5a933abf43f4e38c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3641,
+      "sha256": "0cab4734bc39ace91b864ea92954cde80ff4cda3d078910829d52915ae3fef91"
+    },
+    {
+      "path": "TIMELINE.md",
+      "bytes": 1882,
+      "sha256": "9571b6a9ce54e589473fe126b975645b287e68e6983fd3bdd26dbab5cb55a539"
+    }
+  ]
+}

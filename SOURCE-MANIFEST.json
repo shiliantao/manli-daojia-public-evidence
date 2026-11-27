@@ -1,7 +1,7 @@
 {
   "purpose": "选择性公开、防止侵权并记录开发时间；不开源",
-  "generatedAt": "2026-11-27T20:19:33.731866+08:00",
-  "publicTag": "v2026-11-27-2019",
+  "generatedAt": "2026-11-27T20:41:49.957131+08:00",
+  "publicTag": "v2026-11-27-2039",
   "originalProject": {
     "commit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
     "tag": "v2026-11-27-1908",
@@ -49,14 +49,89 @@
       "sha256": "7c5fc653c42c997a822e6ec81aaf56df89b3dbae6ac86348e9f88860d25650f5"
     },
     {
-      "path": "images/admin-dashboard.png",
+      "path": "images/admin/categories.png",
+      "bytes": 167589,
+      "sha256": "47a12201f92ee5e78cb3e744778a5a3f6c7b742506205c649f7873df92b4edc6"
+    },
+    {
+      "path": "images/admin/dashboard.png",
       "bytes": 101958,
       "sha256": "073c132c58e243165172c915430eb9643cd5f4cec2d39d8570f5d18c3b48f8cf"
     },
     {
-      "path": "images/frontend-category.png",
-      "bytes": 149615,
-      "sha256": "b0897ae0bb706e0c3b610b6c512511f3ee2df1559f65783c1f7ee1cbd78d31d1"
+      "path": "images/admin/finance.png",
+      "bytes": 73757,
+      "sha256": "14f5b5b8d80f429978d3303a6640626364deb6234f0d2084cb3ec492f1157908"
+    },
+    {
+      "path": "images/admin/flash-sale.png",
+      "bytes": 162281,
+      "sha256": "3fe0e31e126c0b95214ab00d91259c557117ffe96e186121172437b1f134595f"
+    },
+    {
+      "path": "images/admin/marketing.png",
+      "bytes": 126397,
+      "sha256": "181eb5c9a652a32f59162f38ae16a8117742ed7ab93c6caea60e562e3c370088"
+    },
+    {
+      "path": "images/admin/membership.png",
+      "bytes": 81773,
+      "sha256": "b314a34ecfc5800e52255fe3ccc906725eaeb47830264180046cb8fd87a9adce"
+    },
+    {
+      "path": "images/admin/permissions.png",
+      "bytes": 162164,
+      "sha256": "18a6dd591c9aa4d3628e12e5734836b57ea452cbbf5862441826f258ce82f5eb"
+    },
+    {
+      "path": "images/admin/products.png",
+      "bytes": 194775,
+      "sha256": "079c3945709daecfeb60bc5fbf49ebbd8e591f6b452fffd1f249deb3a9abf6e9"
+    },
+    {
+      "path": "images/admin/service-desk.png",
+      "bytes": 75543,
+      "sha256": "c0dc1e49b7909db9b9cb1930954ddfa709c646e3d87deac6e733cecbfa1021d9"
+    },
+    {
+      "path": "images/frontend/address.png",
+      "bytes": 22786,
+      "sha256": "94fb81ff83b3cb5f9a050a1c5f04f01fff6f26b595988cbb6eb3d8366d27a072"
+    },
+    {
+      "path": "images/frontend/cart.png",
+      "bytes": 153299,
+      "sha256": "d09bf0dd290aba3cd779c4faf7a0db2ee3c6ec9f18c28c8545fa91db6ca14265"
+    },
+    {
+      "path": "images/frontend/category.png",
+      "bytes": 111667,
+      "sha256": "0a5b042f5b078050578b92bcb61552aaec12f7aeb07d7fd9a69d9619942db955"
+    },
+    {
+      "path": "images/frontend/home.png",
+      "bytes": 223969,
+      "sha256": "23254a1c635e177a4e1d43c72ba072f1cb4108ae59c71870579cc94f7206f9c2"
+    },
+    {
+      "path": "images/frontend/membership.png",
+      "bytes": 47412,
+      "sha256": "52898118e9d13f0031a9ec49fd1b974efc792ac22699880083148e5fe487f2ed"
+    },
+    {
+      "path": "images/frontend/orders.png",
+      "bytes": 80746,
+      "sha256": "ef014849a8e17cc8365780e3b084550c9f4aef170be74e3a088804ae156d6391"
+    },
+    {
+      "path": "images/frontend/profile.png",
+      "bytes": 64828,
+      "sha256": "bd5ec0bcb864ce6abcfeb6777f349ea5bcd64568f084c0f65ba832c0b5666232"
+    },
+    {
+      "path": "images/frontend/service.png",
+      "bytes": 25555,
+      "sha256": "641d61467a74747f3692515133f133d900fee3e55065852daa09afc5f0e02c12"
     },
     {
       "path": "NOTICE.md",
@@ -65,13 +140,27 @@
     },
     {
       "path": "README.md",
-      "bytes": 3641,
-      "sha256": "0cab4734bc39ace91b864ea92954cde80ff4cda3d078910829d52915ae3fef91"
+      "bytes": 7112,
+      "sha256": "1955c5b672c0e771528ddb6c066464b4ce65d09c544ffd8fdcf161a98b3685ec"
     },
     {
       "path": "TIMELINE.md",
-      "bytes": 1882,
-      "sha256": "9571b6a9ce54e589473fe126b975645b287e68e6983fd3bdd26dbab5cb55a539"
+      "bytes": 2020,
+      "sha256": "c60106d37bdff173aa1fae2c9d94a2f3a2ce024de4b2733b3704d1d830dfccc8"
     }
-  ]
+  ],
+  "previousPublicTag": "v2026-11-27-2019",
+  "gallery": {
+    "total": 17,
+    "frontend": 8,
+    "admin": 9,
+    "redacted": [
+      "images/frontend/orders.png",
+      "images/frontend/membership.png",
+      "images/frontend/address.png",
+      "images/admin/permissions.png",
+      "images/admin/finance.png"
+    ],
+    "note": "开发环境界面，仅作成果展示；敏感字段已在公开副本中脱敏，原始附件未修改。"
+  }
 }

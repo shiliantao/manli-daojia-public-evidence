@@ -1,7 +1,7 @@
 {
   "purpose": "选择性公开、防止侵权并记录开发时间；不开源",
-  "generatedAt": "2026-11-27T20:41:49.957131+08:00",
-  "publicTag": "v2026-11-27-2039",
+  "generatedAt": "2026-11-27T20:51:03.226631+08:00",
+  "publicTag": "v2026-11-27-2051",
   "originalProject": {
     "commit": "8f4d632a5012b1e9ed227a9dfd69fc16a8be230a",
     "tag": "v2026-11-27-1908",
@@ -140,8 +140,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7112,
-      "sha256": "1955c5b672c0e771528ddb6c066464b4ce65d09c544ffd8fdcf161a98b3685ec"
+      "bytes": 9577,
+      "sha256": "de4a2a9f01972809356bdaeb40dfab2965165dad725ee55d1bf47492f8ccdc74"
     },
     {
       "path": "TIMELINE.md",
@@ -149,7 +149,7 @@
       "sha256": "c60106d37bdff173aa1fae2c9d94a2f3a2ce024de4b2733b3704d1d830dfccc8"
     }
   ],
-  "previousPublicTag": "v2026-11-27-2019",
+  "previousPublicTag": "v2026-11-27-2039",
   "gallery": {
     "total": 17,
     "frontend": 8,
@@ -161,6 +161,14 @@
       "images/admin/permissions.png",
       "images/admin/finance.png"
     ],
-    "note": "开发环境界面，仅作成果展示；敏感字段已在公开副本中脱敏，原始附件未修改。"
+    "note": "开发环境界面，仅作成果展示；敏感字段已在公开副本中脱敏，原始附件未修改。",
+    "layout": {
+      "type": "linked-thumbnail-tables",
+      "frontendColumns": 4,
+      "adminColumns": 3,
+      "frontendThumbnailWidth": 180,
+      "adminThumbnailWidth": 280,
+      "note": "GitHub 兼容 HTML 表格；缩略图可点击查看原尺寸。"
+    }
   }
 }

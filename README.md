@@ -27,111 +27,112 @@ GitHub 记录属于辅助证据，不单独替代软件著作权登记、公证�
 
 本版本展示 **17 张界面图：8 张客户小程序页面、9 张后台管理页面**。所有图片均来自开发环境，仅用于证明界面设计和功能成果，不作为真实经营数据证明。订单编号、手机号、会员流水号、授权记录和财务金额等字段已明确脱敏，未公开原始敏感内容。
 
+以下均为缩略图，**点击图片可查看原尺寸**。客户小程序按每行 4 张、后台管理按每行 3 张排布，便于集中浏览和比对。
+
 ### 一、客户小程序界面
 
-#### 1. 首页
-
-![小程序首页](images/frontend/home.png)
-
-展示服务区域、商品搜索、新人活动、八类商品入口、限时抢购和首页运营楼层，体现客户进入小程序后的主要购物路径。
-
-#### 2. 商品分类
-
-![小程序商品分类](images/frontend/category.png)
-
-展示一级分类导航、二级分类宫格和销量排行，支持从分类快速进入对应商品列表。
-
-#### 3. 购物车
-
-![小程序购物车](images/frontend/cart.png)
-
-展示商品规格、数量调整、全选、金额合计、结算入口和常购推荐。图中的“测试菜品”等名称为开发环境数据。
-
-#### 4. 个人中心
-
-![小程序个人中心](images/frontend/profile.png)
-
-集中展示订单状态、优惠券、常购清单、收货地址、我的评价、客服与反馈、消息中心和多热线联系入口。
-
-#### 5. 我的订单
-
-![小程序订单列表](images/frontend/orders.png)
-
-展示订单状态筛选、商品摘要、实付金额、再次购买和售后入口。**订单编号已脱敏**，图中金额和商品仅用于界面展示。
-
-#### 6. 订阅会员
-
-![小程序订阅会员](images/frontend/membership.png)
-
-展示月卡、季卡、年卡、会员权益、服务协议、续费和会员记录。**会员流水号已脱敏**。
-
-#### 7. 收货地址
-
-![小程序收货地址](images/frontend/address.png)
-
-展示默认地址、编辑、删除、新增地址及地址变更提示。**手机号和详细收货地址已脱敏**。
-
-#### 8. 客服与反馈
-
-![小程序客服与反馈](images/frontend/service.png)
-
-展示关联订单、文字输入、图片和发送入口。页面没有公开任何真实聊天内容。
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/home.png"><img src="images/frontend/home.png" width="180" alt="小程序首页"></a><br>
+      <b>1. 首页</b><br>
+      <sub>服务区域、商品搜索、新人活动、八类商品入口、限时抢购和运营楼层。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/category.png"><img src="images/frontend/category.png" width="180" alt="小程序商品分类"></a><br>
+      <b>2. 商品分类</b><br>
+      <sub>一级分类导航、二级分类宫格和销量排行，可快速进入商品列表。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/cart.png"><img src="images/frontend/cart.png" width="180" alt="小程序购物车"></a><br>
+      <b>3. 购物车</b><br>
+      <sub>商品规格、数量调整、全选、金额合计、结算和常购推荐；商品为测试数据。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/profile.png"><img src="images/frontend/profile.png" width="180" alt="小程序个人中心"></a><br>
+      <b>4. 个人中心</b><br>
+      <sub>订单状态、优惠券、常购清单、地址、评价、客服反馈、消息和多热线入口。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/orders.png"><img src="images/frontend/orders.png" width="180" alt="小程序订单列表"></a><br>
+      <b>5. 我的订单</b><br>
+      <sub>状态筛选、商品摘要、实付金额、再次购买和售后入口；订单编号已脱敏。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/membership.png"><img src="images/frontend/membership.png" width="180" alt="小程序订阅会员"></a><br>
+      <b>6. 订阅会员</b><br>
+      <sub>月卡、季卡、年卡、会员权益、协议、续费和记录；会员流水号已脱敏。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/address.png"><img src="images/frontend/address.png" width="180" alt="小程序收货地址"></a><br>
+      <b>7. 收货地址</b><br>
+      <sub>默认地址、编辑、删除、新增和变更提示；手机号及详细地址已脱敏。</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="images/frontend/service.png"><img src="images/frontend/service.png" width="180" alt="小程序客服与反馈"></a><br>
+      <b>8. 客服与反馈</b><br>
+      <sub>关联订单、文字输入、图片和发送入口；不含任何真实聊天内容。</sub>
+    </td>
+  </tr>
+</table>
 
 ### 二、后台管理界面
 
-#### 1. 经营工作台
-
-![后台经营工作台](images/admin/dashboard.png)
-
-展示销售、订单、待处理履约、配送异常、售后、新增用户和打印异常等指标，并提供各业务模块入口。
-
-#### 2. 商品列表
-
-![后台商品列表](images/admin/products.png)
-
-展示商品筛选、分类、自提仓、价格、库存、周销量和修改删除操作。库存及商品数据为开发环境内容。
-
-#### 3. 商品分类
-
-![后台商品分类](images/admin/categories.png)
-
-展示两级分类树、图标、排序、启用状态以及新增子分类、修改和删除操作。
-
-#### 4. 首页营销活动
-
-![后台首页营销活动](images/admin/marketing.png)
-
-展示首页运营位的商品和规格配置、启用状态及活动设置入口，用于管理客户端首页楼层。
-
-#### 5. 限时抢购
-
-![后台限时抢购](images/admin/flash-sale.png)
-
-展示活动名称、起止时间、启停状态、参与规格和抢购价设置，以及活动结束后的前端提示逻辑。
-
-#### 6. 客服工作台
-
-![后台客服工作台](images/admin/service-desk.png)
-
-展示会话列表、未读筛选、刷新和会话处理区域。当前为无会话状态，不包含客户聊天资料。
-
-#### 7. 会员账户
-
-![后台会员账户](images/admin/membership.png)
-
-展示用户筛选、会员卡类型、折扣、有效期、状态和会员流水入口。
-
-#### 8. 组织、角色与区域权限
-
-![后台组织与区域权限](images/admin/permissions.png)
-
-展示区域树、上下级区域维护、授权账号、授权期限和交接说明。**授权账号、区域标识及授权时间记录已脱敏**。
-
-#### 9. 财务汇总
-
-![后台财务汇总](images/admin/finance.png)
-
-展示日、周、月、年和自定义周期查询，以及收入、退款、成本、毛利润和导出功能。**金额和财务明细已脱敏**。
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/dashboard.png"><img src="images/admin/dashboard.png" width="280" alt="后台经营工作台"></a><br>
+      <b>1. 经营工作台</b><br>
+      <sub>销售、订单、履约、配送异常、售后、新增用户、打印异常及业务入口。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/products.png"><img src="images/admin/products.png" width="280" alt="后台商品列表"></a><br>
+      <b>2. 商品列表</b><br>
+      <sub>商品筛选、分类、自提仓、价格、库存、周销量和修改删除；均为开发数据。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/categories.png"><img src="images/admin/categories.png" width="280" alt="后台商品分类"></a><br>
+      <b>3. 商品分类</b><br>
+      <sub>两级分类树、图标、排序、启用状态以及新增子分类、修改和删除。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/marketing.png"><img src="images/admin/marketing.png" width="280" alt="后台首页营销活动"></a><br>
+      <b>4. 首页营销活动</b><br>
+      <sub>首页运营位的商品、规格、启停状态和活动设置，用于管理客户端楼层。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/flash-sale.png"><img src="images/admin/flash-sale.png" width="280" alt="后台限时抢购"></a><br>
+      <b>5. 限时抢购</b><br>
+      <sub>活动名称、起止时间、启停状态、参与规格、抢购价和结束提示逻辑。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/service-desk.png"><img src="images/admin/service-desk.png" width="280" alt="后台客服工作台"></a><br>
+      <b>6. 客服工作台</b><br>
+      <sub>会话列表、未读筛选、刷新和处理区域；无会话状态，不含客户聊天资料。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/membership.png"><img src="images/admin/membership.png" width="280" alt="后台会员账户"></a><br>
+      <b>7. 会员账户</b><br>
+      <sub>用户筛选、会员卡类型、折扣、有效期、状态和会员流水入口。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/permissions.png"><img src="images/admin/permissions.png" width="280" alt="后台组织与区域权限"></a><br>
+      <b>8. 组织、角色与区域权限</b><br>
+      <sub>区域树、上下级维护、授权账号、期限和交接；账号、区域及时间已脱敏。</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="images/admin/finance.png"><img src="images/admin/finance.png" width="280" alt="后台财务汇总"></a><br>
+      <b>9. 财务汇总</b><br>
+      <sub>多周期查询、收入、退款、成本、毛利润和导出；金额及财务明细已脱敏。</sub>
+    </td>
+  </tr>
+</table>
 
 ## 选择性公开代码
 
